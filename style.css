@@ -1,0 +1,107 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9fafc;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #8518c9;
+  color: white;
+  padding: 40px 0 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3em;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Navigation bar */
+nav {
+  background: #234370;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Content */
+.content {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: rgb(27, 23, 23);
+}
+
+header h1 {
+  color: white;
+  font-size: 3em;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Lists */
+ol, ul {
+  margin: 15px 0;
+  padding-left: 40px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+/* Image */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* Button link */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #532bb0;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #552370;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #e6eef9;
+  margin-top: 20px;
+  font-size: 14px;
+}
